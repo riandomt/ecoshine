@@ -1,6 +1,8 @@
 /* =========================================
    PAGE OFFRE (SPÉCIFIQUE)
    ========================================= */
+
+/* Surtitre et barre décorative */
 .eyebrow {
     display: inline-flex;
     align-items: center;
@@ -21,6 +23,7 @@
     background-color: var(--color-cyan);
 }
 
+/* Variantes chromatiques des surtitres */
 .eyebrow.text-blue { color: var(--color-blue); }
 .eyebrow-line.bg-blue { background-color: var(--color-blue); }
 .eyebrow.text-dark { color: var(--color-black-gray); }
@@ -42,6 +45,7 @@
     color: var(--color-gray);
 }
 
+/* Styles de boutons partagés sur la page Offre */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -98,7 +102,7 @@
     border-color: var(--color-blue);
 }
 
-/* En-tête Offre */
+/* En-tête de la page Offre */
 .offre-hero {
     background-color: var(--color-black);
     color: var(--color-white);
@@ -128,18 +132,20 @@
     gap: var(--space-md);
 }
 
-/* Cartes formules particuliers */
+/* Section des formules particuliers */
 .formules-section {
     background-color: var(--color-white);
     padding: var(--space-3xl) 0;
 }
 
+/* Grille à 3 colonnes */
 .cards-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: var(--space-l);
 }
 
+/* Carte de formule en colonne flexible pour aligner le bouton en bas */
 .offre-card {
     display: flex;
     flex-direction: column;
@@ -149,11 +155,13 @@
     padding: var(--space-l);
 }
 
+/* Mise en avant visuelle de la formule principale */
 .offre-card-featured {
     border-color: var(--color-blue);
     box-shadow: 0 12px 28px rgba(13, 122, 196, 0.1);
 }
 
+/* Pastille de catégorie */
 .offre-badge {
     align-self: flex-start;
     margin-bottom: var(--space-s);
@@ -184,6 +192,7 @@
     color: var(--color-gray);
 }
 
+/* Liste des prestations incluses avec puce verte personnalisée */
 .offre-features {
     display: flex;
     flex-direction: column;
@@ -208,12 +217,13 @@
     font-weight: 700;
 }
 
+/* Pousse le bouton vers le bas de la carte */
 .offre-card .btn {
     margin-top: auto;
     width: 100%;
 }
 
-/* Section Pro & Flottes (fond vert) */
+/* Section Pro & Flottes sur fond vert */
 .pro-section {
     background-color: var(--color-green);
     color: var(--color-white);
@@ -256,7 +266,7 @@
     margin-top: var(--space-xl);
 }
 
-/* Étapes d'intervention */
+/* Section déroulement de l'intervention en 3 étapes */
 .steps-section {
     background-color: var(--color-white);
     padding: var(--space-3xl) 0;
@@ -269,6 +279,7 @@
     padding: var(--space-l);
 }
 
+/* Numéro d'étape (01, 02, 03) */
 .step-number {
     display: inline-block;
     margin-bottom: var(--space-s);
@@ -278,7 +289,7 @@
     color: var(--color-blue);
 }
 
-/* Bannière CTA finale */
+/* Bannière appel à l'action en bas de page */
 .cta-banner {
     background-color: var(--color-blue);
     color: var(--color-black);
@@ -319,7 +330,7 @@
     text-underline-offset: 4px;
 }
 
-/* Responsive */
+/* Passage en colonne unique sous 1024px */
 @media (max-width: 1024px) {
     .cards-grid {
         grid-template-columns: 1fr;

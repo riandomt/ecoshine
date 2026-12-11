@@ -1,6 +1,8 @@
 /* =========================================
    PAGE CONTACT (SPÉCIFIQUE)
    ========================================= */
+
+/* Surtitre et ligne décorative */
 .eyebrow {
     display: inline-flex;
     align-items: center;
@@ -24,6 +26,7 @@
 .text-blue { color: var(--color-blue); }
 .text-green { color: var(--color-green); }
 
+/* Boutons du formulaire */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -52,7 +55,7 @@
     color: var(--color-black);
 }
 
-/* En-tête Contact */
+/* En-tête de la page Contact */
 .contact-hero {
     background-color: var(--color-black);
     color: var(--color-white);
@@ -76,12 +79,13 @@
     color: rgba(248, 251, 251, 0.78);
 }
 
-/* Mise en page principale */
+/* Section principale contenant formulaire et encadrés latéraux */
 .contact-main-section {
     background-color: var(--color-white);
     padding: var(--space-3xl) 0;
 }
 
+/* Disposition asymétrique : formulaire plus large à gauche, infos à droite */
 .contact-layout {
     display: grid;
     grid-template-columns: 1.5fr 1fr;
@@ -89,7 +93,7 @@
     gap: var(--space-xl);
 }
 
-/* Carte formulaire */
+/* Carte du formulaire */
 .form-card {
     background-color: var(--color-white);
     border: 1px solid rgba(30, 41, 59, 0.12);
@@ -110,12 +114,14 @@
     color: var(--color-gray);
 }
 
+/* Pile verticale des champs du formulaire */
 .contact-form {
     display: flex;
     flex-direction: column;
     gap: var(--space-md);
 }
 
+/* Ligne à 2 colonnes pour regrouper deux champs */
 .form-row {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -135,6 +141,7 @@
     color: var(--color-black-gray);
 }
 
+/* Champs de saisie, listes déroulantes et zone de texte */
 .form-group input,
 .form-group select,
 .form-group textarea {
@@ -149,6 +156,7 @@
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+/* Halo de focus accessible */
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
@@ -162,6 +170,7 @@
     min-height: 100px;
 }
 
+/* Cases à cocher d'options complémentaires */
 .options-grid {
     display: flex;
     flex-wrap: wrap;
@@ -190,7 +199,7 @@
     flex-shrink: 0;
 }
 
-/* Bloc simulateur de tarif en direct */
+/* Encadré sombre d'estimation tarifaire en direct */
 .simulator-box {
     margin-top: var(--space-s);
     padding: var(--space-l);
@@ -222,6 +231,7 @@
     color: rgba(248, 251, 251, 0.85);
 }
 
+/* Montant estimé mis en avant en vert clair */
 .simulator-price {
     font-size: clamp(1.75rem, 3.5vw, 2.4rem);
     font-weight: 700;
@@ -237,6 +247,7 @@
     color: rgba(248, 251, 251, 0.68);
 }
 
+/* Case de consentement RGPD */
 .form-check {
     display: flex;
     align-items: flex-start;
@@ -263,7 +274,7 @@
     align-self: flex-start;
 }
 
-/* Colonne latérale coordonnées */
+/* Colonne latérale de coordonnées et rappel écologique */
 .aside-stack {
     display: flex;
     flex-direction: column;
@@ -319,6 +330,7 @@
     text-underline-offset: 3px;
 }
 
+/* Bloc latéral vert de rappel écologique */
 .info-box-eco {
     background-color: var(--color-green);
     border-color: transparent;
@@ -355,13 +367,14 @@
     color: var(--color-cyan);
 }
 
-/* Responsive */
+/* Adaptation tablette (<= 1024px) */
 @media (max-width: 1024px) {
     .contact-layout {
         grid-template-columns: 1fr;
     }
 }
 
+/* Adaptation mobile (<= 600px) */
 @media (max-width: 600px) {
     .form-row {
         grid-template-columns: 1fr;

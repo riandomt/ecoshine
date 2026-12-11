@@ -1,6 +1,8 @@
 /* =========================================
    PAGE ENGAGEMENT (SPÉCIFIQUE)
    ========================================= */
+
+/* Surtitre en majuscules accompagné d'un trait décoratif */
 .eyebrow {
     display: inline-flex;
     align-items: center;
@@ -13,6 +15,7 @@
     color: var(--color-cyan);
 }
 
+/* Trait horizontal décoratif placé avant le texte du surtitre */
 .eyebrow-line {
     display: inline-block;
     width: 1.5rem;
@@ -21,9 +24,11 @@
     background-color: var(--color-cyan);
 }
 
+/* Variante bleue du surtitre et de son trait pour les sections claires */
 .eyebrow.text-blue { color: var(--color-blue); }
 .eyebrow-line.bg-blue { background-color: var(--color-blue); }
 
+/* Titre principal de section avec taille fluide selon la largeur d'écran */
 .section-title {
     margin: 0 0 var(--space-md);
     font-size: clamp(1.8rem, 4vw, 2.75rem);
@@ -32,6 +37,7 @@
     color: var(--color-black-gray);
 }
 
+/* Paragraphe d'introduction limité en largeur pour faciliter la lecture */
 .section-desc {
     margin: 0 0 var(--space-xl);
     max-width: 46rem;
@@ -40,6 +46,7 @@
     color: var(--color-gray);
 }
 
+/* Style générique des boutons d'action avec légère élévation au survol */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -56,16 +63,19 @@
 
 .btn:hover { transform: translateY(-1px); }
 
+/* Bouton principal bleu */
 .btn-primary {
     background-color: var(--color-blue);
     color: var(--color-white);
 }
 
+/* Passage au cyan au survol du bouton principal */
 .btn-primary:hover {
     background-color: var(--color-cyan);
     color: var(--color-black);
 }
 
+/* Titre interne des cartes */
 .card-title {
     margin: 0 0 var(--space-s);
     font-size: 1.15rem;
@@ -73,6 +83,7 @@
     color: var(--color-black-gray);
 }
 
+/* Texte descriptif interne des cartes */
 .card-text {
     margin: 0;
     font-size: 0.95rem;
@@ -80,6 +91,7 @@
     color: var(--color-gray);
 }
 
+/* Carte standard à fond blanc et bordure légère */
 .info-card {
     background-color: var(--color-white);
     border: 1px solid rgba(30, 41, 59, 0.12);
@@ -87,19 +99,25 @@
     padding: var(--space-l);
 }
 
+/* Grille à 3 colonnes égales */
 .cards-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: var(--space-l);
 }
 
-/* En-tête Engagement */
+/* =========================================
+   EN-TÊTE ENGAGEMENT (HERO)
+   ========================================= */
+
+/* Bannière sombre d'introduction de la page */
 .engagement-hero {
     background-color: var(--color-black);
     color: var(--color-white);
     padding: var(--space-3xl) 0;
 }
 
+/* Titre principal H1 de l'en-tête */
 .engagement-hero-title {
     margin: 0 0 var(--space-md);
     max-width: 48rem;
@@ -109,6 +127,7 @@
     color: var(--color-white);
 }
 
+/* Paragraphe d'accroche sous le H1 */
 .engagement-hero-lead {
     margin: 0 0 var(--space-xl);
     max-width: 42rem;
@@ -117,12 +136,14 @@
     color: rgba(248, 251, 251, 0.78);
 }
 
+/* Conteneur flexible des badges chiffrés */
 .hero-badges {
     display: flex;
     flex-wrap: wrap;
     gap: var(--space-md);
 }
 
+/* Pastille translucide mettant en avant un chiffre ou avantage clé */
 .stat-pill {
     display: inline-flex;
     align-items: center;
@@ -135,17 +156,23 @@
     color: var(--color-white);
 }
 
+/* Icône verte à l'intérieur des pastilles */
 .stat-pill .material-symbols-outlined {
     font-size: 1.2rem;
     color: var(--color-green-light);
 }
 
-/* Mission, vision & valeurs */
+/* =========================================
+   MISSION, VISION & VALEURS
+   ========================================= */
+
+/* Section blanche dédiée à la mission, la vision et aux 4 valeurs */
 .mission-section {
     background-color: var(--color-white);
     padding: var(--space-3xl) 0;
 }
 
+/* Grille à 2 colonnes pour Mission et Vision */
 .mv-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -153,6 +180,7 @@
     margin-bottom: var(--space-l);
 }
 
+/* Carte gris très clair pour Mission et Vision */
 .mv-card {
     background-color: var(--color-white-gray);
     border: 1px solid rgba(30, 41, 59, 0.1);
@@ -160,34 +188,43 @@
     padding: var(--space-l);
 }
 
+/* Taille des icônes dans les cartes Mission/Vision et Valeurs */
 .mv-icon,
 .value-icon {
     font-size: 2rem;
     margin-bottom: var(--space-s);
 }
 
+/* Classes utilitaires de couleur d'icône et de texte */
 .mv-icon { color: var(--color-blue); }
 .text-green { color: var(--color-green); }
 .text-blue { color: var(--color-blue); }
 
+/* Grille à 4 colonnes pour les 4 valeurs d'EcoShine */
 .values-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: var(--space-l);
 }
 
-/* Bloc écologie fond vert */
+/* =========================================
+   BLOC ÉCOLOGIE (FOND VERT)
+   ========================================= */
+
+/* Section mise en valeur sur fond vert écologique */
 .eco-impact-section {
     background-color: var(--color-green);
     color: var(--color-white);
     padding: var(--space-3xl) 0;
 }
 
+/* Textes et ligne blancs pour contraster sur le fond vert */
 .eyebrow-eco,
 .eco-title { color: var(--color-white); }
 .eyebrow-eco .eyebrow-line { background-color: var(--color-white); }
 .eco-desc { color: rgba(248, 251, 251, 0.9); }
 
+/* Carte sombre semi-transparente sur fond vert */
 .eco-card {
     background-color: rgba(11, 21, 25, 0.16);
     border: 1px solid rgba(248, 251, 251, 0.22);
@@ -215,24 +252,31 @@
     color: rgba(248, 251, 251, 0.9);
 }
 
+/* Mention discrète de la source statistique en bas de section */
 .source-note {
     margin: var(--space-l) 0 0;
     font-size: 0.85rem;
     color: rgba(248, 251, 251, 0.82);
 }
 
-/* Gouvernance & retombées */
+/* =========================================
+   GOUVERNANCE & RETOMBÉES
+   ========================================= */
+
+/* Section blanche dédiée à la gouvernance et aux impacts */
 .governance-section {
     background-color: var(--color-white);
     padding: var(--space-3xl) 0;
 }
 
+/* Grille à 2 colonnes pour les grands panneaux */
 .two-col-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-l);
 }
 
+/* Panneau encadré */
 .panel-card {
     background-color: var(--color-white);
     border: 1px solid rgba(30, 41, 59, 0.12);
@@ -247,12 +291,14 @@
     color: var(--color-black-gray);
 }
 
+/* Sous-grille séparant les retombées positives des points de vigilance */
 .impacts-split {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-l);
 }
 
+/* Sous-titre de colonne d'impact */
 .impact-subtitle {
     margin: 0 0 var(--space-s);
     font-size: 0.95rem;
@@ -261,6 +307,7 @@
     letter-spacing: 0.05em;
 }
 
+/* Liste verticale des points de gouvernance et d'impact */
 .engagement-list {
     display: flex;
     flex-direction: column;
@@ -270,15 +317,21 @@
     color: var(--color-gray);
 }
 
+/* Mise en gras des intitulés de liste */
 .engagement-list strong {
     color: var(--color-black-gray);
 }
 
+/* Espacement au-dessus du bouton final de prise de contact */
 .engagement-cta {
     margin-top: var(--space-xl);
 }
 
-/* Responsive */
+/* =========================================
+   RESPONSIVE (TABLETTE & MOBILE)
+   ========================================= */
+
+/* Tablette (écrans <= 1024px) : 2 colonnes pour les valeurs, 1 colonne pour le reste */
 @media (max-width: 1024px) {
     .values-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -291,6 +344,7 @@
     }
 }
 
+/* Mobile (écrans <= 600px) : passage de toutes les grilles en 1 colonne */
 @media (max-width: 600px) {
     .values-grid,
     .impacts-split {
