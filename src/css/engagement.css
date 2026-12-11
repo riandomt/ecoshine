@@ -1,0 +1,299 @@
+/* =========================================
+   PAGE ENGAGEMENT (SPÉCIFIQUE)
+   ========================================= */
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0 0 var(--space-md);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-cyan);
+}
+
+.eyebrow-line {
+    display: inline-block;
+    width: 1.5rem;
+    height: 2px;
+    border-radius: 2px;
+    background-color: var(--color-cyan);
+}
+
+.eyebrow.text-blue { color: var(--color-blue); }
+.eyebrow-line.bg-blue { background-color: var(--color-blue); }
+
+.section-title {
+    margin: 0 0 var(--space-md);
+    font-size: clamp(1.8rem, 4vw, 2.75rem);
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--color-black-gray);
+}
+
+.section-desc {
+    margin: 0 0 var(--space-xl);
+    max-width: 46rem;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: var(--color-gray);
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.85rem 1.75rem;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.btn:hover { transform: translateY(-1px); }
+
+.btn-primary {
+    background-color: var(--color-blue);
+    color: var(--color-white);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-cyan);
+    color: var(--color-black);
+}
+
+.card-title {
+    margin: 0 0 var(--space-s);
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--color-black-gray);
+}
+
+.card-text {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--color-gray);
+}
+
+.info-card {
+    background-color: var(--color-white);
+    border: 1px solid rgba(30, 41, 59, 0.12);
+    border-radius: 12px;
+    padding: var(--space-l);
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-l);
+}
+
+/* En-tête Engagement */
+.engagement-hero {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    padding: var(--space-3xl) 0;
+}
+
+.engagement-hero-title {
+    margin: 0 0 var(--space-md);
+    max-width: 48rem;
+    font-size: clamp(2.1rem, 4.5vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--color-white);
+}
+
+.engagement-hero-lead {
+    margin: 0 0 var(--space-xl);
+    max-width: 42rem;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    color: rgba(248, 251, 251, 0.78);
+}
+
+.hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+}
+
+.stat-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    background-color: rgba(248, 251, 251, 0.06);
+    border: 1px solid rgba(248, 251, 251, 0.14);
+    color: var(--color-white);
+}
+
+.stat-pill .material-symbols-outlined {
+    font-size: 1.2rem;
+    color: var(--color-green-light);
+}
+
+/* Mission, vision & valeurs */
+.mission-section {
+    background-color: var(--color-white);
+    padding: var(--space-3xl) 0;
+}
+
+.mv-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-l);
+    margin-bottom: var(--space-l);
+}
+
+.mv-card {
+    background-color: var(--color-white-gray);
+    border: 1px solid rgba(30, 41, 59, 0.1);
+    border-radius: 12px;
+    padding: var(--space-l);
+}
+
+.mv-icon,
+.value-icon {
+    font-size: 2rem;
+    margin-bottom: var(--space-s);
+}
+
+.mv-icon { color: var(--color-blue); }
+.text-green { color: var(--color-green); }
+.text-blue { color: var(--color-blue); }
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-l);
+}
+
+/* Bloc écologie fond vert */
+.eco-impact-section {
+    background-color: var(--color-green);
+    color: var(--color-white);
+    padding: var(--space-3xl) 0;
+}
+
+.eyebrow-eco,
+.eco-title { color: var(--color-white); }
+.eyebrow-eco .eyebrow-line { background-color: var(--color-white); }
+.eco-desc { color: rgba(248, 251, 251, 0.9); }
+
+.eco-card {
+    background-color: rgba(11, 21, 25, 0.16);
+    border: 1px solid rgba(248, 251, 251, 0.22);
+    border-radius: 12px;
+    padding: var(--space-l);
+}
+
+.eco-icon {
+    font-size: 2rem;
+    color: var(--color-white);
+    margin-bottom: var(--space-s);
+}
+
+.eco-card-title {
+    margin: 0 0 var(--space-s);
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--color-white);
+}
+
+.eco-card-text {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: rgba(248, 251, 251, 0.9);
+}
+
+.source-note {
+    margin: var(--space-l) 0 0;
+    font-size: 0.85rem;
+    color: rgba(248, 251, 251, 0.82);
+}
+
+/* Gouvernance & retombées */
+.governance-section {
+    background-color: var(--color-white);
+    padding: var(--space-3xl) 0;
+}
+
+.two-col-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-l);
+}
+
+.panel-card {
+    background-color: var(--color-white);
+    border: 1px solid rgba(30, 41, 59, 0.12);
+    border-radius: 12px;
+    padding: var(--space-l);
+}
+
+.panel-title {
+    margin: 0 0 var(--space-md);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--color-black-gray);
+}
+
+.impacts-split {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-l);
+}
+
+.impact-subtitle {
+    margin: 0 0 var(--space-s);
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.engagement-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    font-size: 0.93rem;
+    line-height: 1.55;
+    color: var(--color-gray);
+}
+
+.engagement-list strong {
+    color: var(--color-black-gray);
+}
+
+.engagement-cta {
+    margin-top: var(--space-xl);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cards-grid,
+    .mv-grid,
+    .two-col-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .values-grid,
+    .impacts-split {
+        grid-template-columns: 1fr;
+    }
+}

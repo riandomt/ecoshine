@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/contact.css">
+    <title>EcoShine — Contact &amp; Estimation</title>
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="../../index.html" class="navbar-logo">
+            <img src="../img/ecoshine-logo.webp" alt="Logo EcoShine" class="img-l">
+        </a>
+
+        <button type="button" class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+            <span class="nav-toggle-bar" aria-hidden="true"></span>
+            <span class="nav-toggle-bar" aria-hidden="true"></span>
+            <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+
+        <nav class="nav-menu" id="main-nav">
+            <ul class="hidden-list">
+                <li><a href="../../index.html" class="nav-link">Accueil</a></li>
+                <li><a href="offre.html" class="nav-link">Offre</a></li>
+                <li><a href="engagement.html" class="nav-link">Engagement</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="btn-cta">Prendre rendez-vous</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-hero">
+            <div class="container">
+                <p class="eyebrow"><span class="eyebrow-line"></span> CONTACT • TOULOUSE</p>
+                <h1 class="contact-hero-title">Estimer votre tarif &amp; réserver</h1>
+                <p class="contact-hero-lead">
+                    Choisissez votre véhicule, la formule, l'état et l'horaire souhaité pour obtenir une estimation immédiate.
+                </p>
+            </div>
+        </section>
+
+        <section class="contact-main-section">
+            <div class="container contact-layout">
+                <div class="form-card">
+                    <form class="contact-form" id="contact-form" action="#" method="post">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="vehicule">Type de véhicule *</label>
+                                <select id="vehicule" name="vehicule" required>
+                                    <option value="citadine" selected>Citadine</option>
+                                    <option value="berline">Berline / Break</option>
+                                    <option value="suv">SUV / 4x4 / Monospace</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="formule">Formule *</label>
+                                <select id="formule" name="formule" required>
+                                    <option value="exterieur" selected>Nettoyage extérieur</option>
+                                    <option value="interieur">Nettoyage intérieur</option>
+                                    <option value="complet">Nettoyage complet</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="etat">État du véhicule *</label>
+                                <select id="etat" name="etat" required>
+                                    <option value="bon" selected>Bon état</option>
+                                    <option value="sale">Salissures marquées (+15 €)</option>
+                                    <option value="tres-sale">Très encrassé (+30 €)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="horaire">Horaire souhaité *</label>
+                                <select id="horaire" name="horaire" required>
+                                    <option value="matin">Matin (8h30 – 12h00)</option>
+                                    <option value="midi">Midi (12h00 – 14h00)</option>
+                                    <option value="apres-midi" selected>Après-midi (14h00 – 18h30)</option>
+                                    <option value="soiree">Soirée (18h30 – 20h00)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <span class="group-label">Options</span>
+                            <div class="options-grid">
+                                <label class="option-item">
+                                    <input type="checkbox" name="options" value="anti-odeurs">
+                                    <span id="label-anti-odeurs">Anti-odeurs (+15 €)</span>
+                                </label>
+                                <label class="option-item">
+                                    <input type="checkbox" name="options" value="cuirs">
+                                    <span id="label-cuirs">Soin cuirs (+20 €)</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="nom">Nom et prénom *</label>
+                                <input type="text" id="nom" name="nom" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="telephone">Téléphone *</label>
+                                <input type="tel" id="telephone" name="telephone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="infos">Informations complémentaires</label>
+                            <textarea id="infos" name="infos" rows="3"
+                                placeholder="Lieu sur Toulouse, modèle, accès parking..."></textarea>
+                        </div>
+
+                        <div class="simulator-box" aria-live="polite">
+                            <div class="simulator-top">
+                                <div>
+                                    <span class="simulator-label">Estimation tarifaire</span>
+                                    <p class="simulator-summary" id="sim-summary"></p>
+                                </div>
+                                <div class="simulator-price" id="sim-total"></div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary form-submit">Envoyer →</button>
+                    </form>
+                </div>
+
+                <aside class="aside-stack">
+                    <div class="info-box">
+                        <h2 class="box-title">Contact direct</h2>
+                        <ul class="hidden-list contact-details">
+                            <li>
+                                <span class="material-symbols-outlined text-blue" aria-hidden="true">call</span>
+                                <div>
+                                    <strong>Téléphone</strong>
+                                    <a href="tel:+33617691840">06 17 69 18 40</a>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="material-symbols-outlined text-green" aria-hidden="true">location_on</span>
+                                <div>
+                                    <strong>Secteur</strong>
+                                    <span>Toulouse et agglomération</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="info-box info-box-eco">
+                        <span class="material-symbols-outlined eco-box-icon" aria-hidden="true">eco</span>
+                        <h3 class="box-title">Vapeur sèche</h3>
+                        <p class="box-text">
+                            Intervention autonome à domicile ou sur votre lieu de travail, sans raccordement d'eau.
+                        </p>
+                        <a href="engagement.html" class="box-link">Nos engagements →</a>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="../../index.html" class="navbar-logo">
+                    <img src="../img/ecoshine-logo.webp" alt="Logo EcoShine" class="img-l">
+                </a>
+                <p class="footer-desc">
+                    Nettoyage et detailing automobile à domicile ou en entreprise, respectueux de l'environnement.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-title">Le site</h2>
+                <ul class="hidden-list footer-list">
+                    <li><a href="../../index.html">Accueil</a></li>
+                    <li><a href="offre.html">Offre</a></li>
+                    <li><a href="engagement.html">Engagement</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-title">Contact</h2>
+                <ul class="hidden-list footer-list">
+                    <li><a href="tel:+33617691840">06 17 69 18 40</a></li>
+                    <li>À domicile ou sur lieu de travail</li>
+                    <li><a href="contact.html" class="footer-link-accent">Prendre rendez-vous</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script src="../js/reservation.js"></script>
+</body>
+
+</html>
